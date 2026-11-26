@@ -8,9 +8,12 @@ authors = [
 ]
 requires-python = ">=3.9"
 dependencies = [
+    "ipykernel>=6.31.0",
     "langchain>=0.3.30",
     "langchain-community>=0.3.31",
     "langchain-core>=0.3.86",
+    "pymupdf>=1.26.5",
+    "pypdf>=6.21.4",
 ]
 
 [project.scripts]
