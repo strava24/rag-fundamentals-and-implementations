@@ -14,8 +14,10 @@ dependencies = [
     "langchain>=0.3.30",
     "langchain-community>=0.3.31",
     "langchain-core>=0.3.86",
+    "langchain-google-genai>=2.1.12",
     "pymupdf>=1.26.5",
     "pypdf>=6.21.4",
+    "python-dotenv>=1.2.1",
     "sentence-transformers>=5.1.2",
 ]
 
