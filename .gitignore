@@ -10,5 +10,8 @@ wheels/
 .venv
 data/
 
+# generated FAISS index
+faiss_store/
+
 # env files
 .env
